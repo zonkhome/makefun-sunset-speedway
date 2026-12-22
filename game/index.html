@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunset Speedway — Kart Racer</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10182e; height: 100%; overflow: hidden;
+    font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif; }
+  #wrap { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+    background: radial-gradient(1200px 700px at 50% 30%, #24355e 0%, #10182e 70%); }
+  canvas { display: block; border-radius: 10px; box-shadow: 0 24px 70px rgba(0,0,0,.55);
+    touch-action: none; cursor: pointer; }
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"
+  aria-label="Sunset Speedway kart racer game"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
